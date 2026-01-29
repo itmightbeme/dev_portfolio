@@ -7,8 +7,8 @@ I’m an entry-level software developer focused on Java, Spring Boot, and web ap
 I’m currently building portfolio projects and preparing for junior software engineering roles.
 
 ## Projects
-Classroom Library (coming soon)
-Taniti (coming soon)
+- Classroom Library (coming soon)
+- Taniti (coming soon)
 
 
 ## Tech I use
